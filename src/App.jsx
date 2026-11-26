@@ -99,7 +99,7 @@ function App() {
   <h2>Chat with KAI</h2>
   <p>My personal AI assistant, powered by Python and Groq.</p>
   <iframe
-    src="https://kai-mdtamalhaque.streamlit.app/"
+   src="https://kai-mdtamalhaque.streamlit.app/?embed=true"
     title="KAI AI Chatbot"
     width="100%"
     height="600"
